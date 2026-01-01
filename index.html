@@ -9,336 +9,221 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <div class="logo">JobPortal</div>
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="profile.html">Profile</a></li>
-                    <li><a href="dashboard.html">Dashboard</a></li>
-                    <li><a href="inbox.html">Inbox</a></li>
-                    <li><a href="tutorials.html">Learning</a></li>
-                </ul>
-                <button class="mobile-toggle" id="mobileToggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-content">
+            <div class="logo">
+    <img src="Screenshot 2025-12-28 171808.png" alt="JobPortal Logo">
+   </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="inbox.html">Inbox</a></li>
+                <li><a href="tutorials.html">Learning</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Find Your Dream Job Today</h1>
+            <p>Connect with top employers and unlock new career opportunities</p>
+
+            <div class="search-box">
+                <div class="search-input-group">
+                    <input type="text" placeholder="Job title, keywords, or company" class="search-input">
+                    <input type="text" placeholder="Location" class="search-input location">
+
+                    <!-- ✅ ADDED FILTER -->
+                    <select id="jobTypeFilter" class="search-input">
+                        <option value="">Job Type</option>
+                        <option value="Remote">Remote</option>
+                        <option value="Hybrid">Hybrid</option>
+                        <option value="On-site">On-site</option>
+                    </select>
+
+                    <button class="btn btn-primary" id="searchBtn">Search Jobs</button>
+                </div>
+            </div>
+
+            <div class="hero-actions">
+                <button class="btn btn-accent" id="uploadResumeBtn">Build Resume</button>
+                <button class="btn btn-accent">Explore Jobs</button>
             </div>
         </div>
-    </nav>
+    </div>
+</section>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Find Your Dream Job Today</h1>
-                <p>Connect with top employers and unlock new career opportunities</p>
-                
-                <div class="search-box">
-                    <div class="search-input-group">
-                        <input type="text" placeholder="Job title, keywords, or company" class="search-input">
-                        <input type="text" placeholder="Location" class="search-input location">
-                        <button class="btn btn-primary">Search Jobs</button>
-                    </div>
-                </div>
-
-                <div class="hero-actions">
-                    <button class="btn btn-accent" id="uploadResumeBtn">Upload Resume</button>
-                    <button class="btn btn-outline">Explore Jobs</button>
-                </div>
+<!-- Featured Categories -->
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3>Technology</h3>
+                <p>2,547 jobs</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🎨</div>
+                <h3>Design</h3>
+                <p>1,234 jobs</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">📊</div>
+                <h3>Marketing</h3>
+                <p>987 jobs</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">💼</div>
+                <h3>Business</h3>
+                <p>1,876 jobs</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🔬</div>
+                <h3>Science</h3>
+                <p>654 jobs</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">⚖️</div>
+                <h3>Legal</h3>
+                <p>432 jobs</p>
             </div>
         </div>
-    </section>
-
-    <!-- Featured Categories -->
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">Browse by Category</h2>
-            <div class="categories-grid">
-                <div class="category-card">
-                    <div class="category-icon">💻</div>
-                    <h3>Technology</h3>
-                    <p>2,547 jobs</p>
-                </div>
-                <div class="category-card">
-                    <div class="category-icon">🎨</div>
-                    <h3>Design</h3>
-                    <p>1,234 jobs</p>
-                </div>
-                <div class="category-card">
-                    <div class="category-icon">📊</div>
-                    <h3>Marketing</h3>
-                    <p>987 jobs</p>
-                </div>
-                <div class="category-card">
-                    <div class="category-icon">💼</div>
-                    <h3>Business</h3>
-                    <p>1,876 jobs</p>
-                </div>
-                <div class="category-card">
-                    <div class="category-icon">🔬</div>
-                    <h3>Science</h3>
-                    <p>654 jobs</p>
-                </div>
-                <div class="category-card">
-                    <div class="category-icon">⚖️</div>
-                    <h3>Legal</h3>
-                    <p>432 jobs</p>
-                </div>
-            </div>
+    </div>
+</section>
+<!-- Recent Jobs -->
+<section class="section section-gray">
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2 class="section-title" style="margin: 0;">Recently Posted Jobs</h2>
+            <a href="jobs.html" class="btn btn-outline btn-sm">View All</a>
         </div>
-    </section>
 
-    <!-- Recent Jobs -->
-    <section class="section section-gray">
-        <div class="container">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
-                <h2 class="section-title" style="margin: 0;">Recently Posted Jobs</h2>
-                <a href="jobs.html" class="btn btn-outline btn-sm">View All</a>
+        <div class="jobs-grid">
+
+            <div class="job-card" data-job-type="Remote">
+                <div class="job-header">
+                    <div class="company-logo">T</div>
+                    <div class="job-info">
+                        <h3>Senior Frontend Developer</h3>
+                        <p class="company-name">TechCorp Inc.</p>
+                    </div>
+                    <button class="bookmark-btn">⭐</button>
+                </div>
+                <div class="job-details">
+                    <span class="badge">Full-time</span>
+                    <span class="badge">Remote</span>
+                </div>
+                <div class="job-meta">
+                    <span>📍 San Francisco, CA</span>
+                    <span>💰 $120k - $150k</span>
+                </div>
+                <p class="job-description">We're looking for an experienced frontend developer to join our growing team...</p>
+                <button class="btn btn-secondary btn-sm">Apply Now</button>
             </div>
-            <div class="jobs-grid">
-                <div class="job-card">
-                    <div class="job-header">
-                        <div class="company-logo">T</div>
-                        <div class="job-info">
-                            <h3>Senior Frontend Developer</h3>
-                            <p class="company-name">TechCorp Inc.</p>
-                        </div>
-                        <button class="bookmark-btn">⭐</button>
-                    </div>
-                    <div class="job-details">
-                        <span class="badge">Full-time</span>
-                        <span class="badge">Remote</span>
-                    </div>
-                    <div class="job-meta">
-                        <span>📍 San Francisco, CA</span>
-                        <span>💰 $120k - $150k</span>
-                    </div>
-                    <p class="job-description">We're looking for an experienced frontend developer to join our growing team...</p>
-                    <button class="btn btn-secondary btn-sm">Apply Now</button>
-                </div>
 
-                <div class="job-card">
-                    <div class="job-header">
-                        <div class="company-logo">D</div>
-                        <div class="job-info">
-                            <h3>UX Designer</h3>
-                            <p class="company-name">DesignHub</p>
-                        </div>
-                        <button class="bookmark-btn">⭐</button>
+            <div class="job-card" data-job-type="Hybrid">
+                <div class="job-header">
+                    <div class="company-logo">D</div>
+                    <div class="job-info">
+                        <h3>UX Designer</h3>
+                        <p class="company-name">DesignHub</p>
                     </div>
-                    <div class="job-details">
-                        <span class="badge">Full-time</span>
-                        <span class="badge">Hybrid</span>
-                    </div>
-                    <div class="job-meta">
-                        <span>📍 New York, NY</span>
-                        <span>💰 $90k - $120k</span>
-                    </div>
-                    <p class="job-description">Join our creative team to design beautiful and intuitive user experiences...</p>
-                    <button class="btn btn-secondary btn-sm">Apply Now</button>
+                    <button class="bookmark-btn">⭐</button>
                 </div>
-
-                <div class="job-card">
-                    <div class="job-header">
-                        <div class="company-logo">M</div>
-                        <div class="job-info">
-                            <h3>Marketing Manager</h3>
-                            <p class="company-name">MarketPro</p>
-                        </div>
-                        <button class="bookmark-btn">⭐</button>
-                    </div>
-                    <div class="job-details">
-                        <span class="badge">Full-time</span>
-                        <span class="badge">On-site</span>
-                    </div>
-                    <div class="job-meta">
-                        <span>📍 Austin, TX</span>
-                        <span>💰 $80k - $100k</span>
-                    </div>
-                    <p class="job-description">Lead our marketing initiatives and drive growth for our expanding business...</p>
-                    <button class="btn btn-secondary btn-sm">Apply Now</button>
+                <div class="job-details">
+                    <span class="badge">Full-time</span>
+                    <span class="badge">Hybrid</span>
                 </div>
-
-                <div class="job-card">
-                    <div class="job-header">
-                        <div class="company-logo">S</div>
-                        <div class="job-info">
-                            <h3>Data Scientist</h3>
-                            <p class="company-name">StartupLabs</p>
-                        </div>
-                        <button class="bookmark-btn">⭐</button>
-                    </div>
-                    <div class="job-details">
-                        <span class="badge">Full-time</span>
-                        <span class="badge">Remote</span>
-                    </div>
-                    <div class="job-meta">
-                        <span>📍 Seattle, WA</span>
-                        <span>💰 $130k - $160k</span>
-                    </div>
-                    <p class="job-description">Analyze complex datasets and build ML models to drive business insights...</p>
-                    <button class="btn btn-secondary btn-sm">Apply Now</button>
+                <div class="job-meta">
+                    <span>📍 New York, NY</span>
+                    <span>💰 $90k - $120k</span>
                 </div>
-
-                <div class="job-card">
-                    <div class="job-header">
-                        <div class="company-logo">C</div>
-                        <div class="job-info">
-                            <h3>Product Manager</h3>
-                            <p class="company-name">CloudSystems</p>
-                        </div>
-                        <button class="bookmark-btn">⭐</button>
-                    </div>
-                    <div class="job-details">
-                        <span class="badge">Full-time</span>
-                        <span class="badge">Hybrid</span>
-                    </div>
-                    <div class="job-meta">
-                        <span>📍 Boston, MA</span>
-                        <span>💰 $110k - $140k</span>
-                    </div>
-                    <p class="job-description">Drive product strategy and work with cross-functional teams to deliver value...</p>
-                    <button class="btn btn-secondary btn-sm">Apply Now</button>
-                </div>
-
-                <div class="job-card">
-                    <div class="job-header">
-                        <div class="company-logo">E</div>
-                        <div class="job-info">
-                            <h3>DevOps Engineer</h3>
-                            <p class="company-name">EnterpriseIT</p>
-                        </div>
-                        <button class="bookmark-btn">⭐</button>
-                    </div>
-                    <div class="job-details">
-                        <span class="badge">Full-time</span>
-                        <span class="badge">Remote</span>
-                    </div>
-                    <div class="job-meta">
-                        <span>📍 Denver, CO</span>
-                        <span>💰 $115k - $145k</span>
-                    </div>
-                    <p class="job-description">Manage infrastructure and implement CI/CD pipelines for our cloud platform...</p>
-                    <button class="btn btn-secondary btn-sm">Apply Now</button>
-                </div>
+                <p class="job-description">Join our creative team to design beautiful and intuitive user experiences...</p>
+                <button class="btn btn-secondary btn-sm">Apply Now</button>
             </div>
+
+            <div class="job-card" data-job-type="On-site">
+                <div class="job-header">
+                    <div class="company-logo">M</div>
+                    <div class="job-info">
+                        <h3>Marketing Manager</h3>
+                        <p class="company-name">MarketPro</p>
+                    </div>
+                    <button class="bookmark-btn">⭐</button>
+                </div>
+                <div class="job-details">
+                    <span class="badge">Full-time</span>
+                    <span class="badge">On-site</span>
+                </div>
+                <div class="job-meta">
+                    <span>📍 Austin, TX</span>
+                    <span>💰 $80k - $100k</span>
+                </div>
+                <p class="job-description">Lead our marketing initiatives and drive growth for our expanding business...</p>
+                <button class="btn btn-secondary btn-sm">Apply Now</button>
+            </div>
+
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Companies -->
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">Hiring Companies</h2>
-            <div class="companies-carousel-container">
-                <button class="carousel-btn prev" id="companiesPrev">‹</button>
-                <div class="companies-slider" id="companiesSlider">
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Logo_of_YouTube_%282015-2017%29.svg" alt="YouTube">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM">
-                    </div>
-                    <div class="company-item">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Tata_Consultancy_Services_Logo.svg" alt="TCS">
-                    </div>
-                </div>
-                <button class="carousel-btn next" id="companiesNext">›</button>
+<!-- Companies -->
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Hiring Companies</h2>
+        <div class="companies-carousel-container">
+            <button class="carousel-btn prev" id="companiesPrev">‹</button>
+            <div class="companies-slider" id="companiesSlider">
+                <div class="company-item"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"></div>
+                <div class="company-item"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"></div>
+                <div class="company-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"></div>
+                <div class="company-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"></div>
+                <div class="company-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png"></div>
+                <div class="company-item"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"></div>
             </div>
+            <button class="carousel-btn next" id="companiesNext">›</button>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Testimonials -->
-    <section class="section section-gray">
-        <div class="container">
-            <h2 class="section-title">What Candidates Say</h2>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="rating">★★★★★</div>
-                    <p>"JobPortal helped me find my dream job in just 2 weeks. The platform is easy to use and the job matches were perfect!"</p>
-                    <div class="testimonial-author">
-                        <strong>Sarah Johnson</strong>
-                        <span>Software Engineer</span>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="rating">★★★★★</div>
-                    <p>"The mock interview feature helped me prepare and land a position at a top tech company. Highly recommend!"</p>
-                    <div class="testimonial-author">
-                        <strong>Michael Chen</strong>
-                        <span>Product Manager</span>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="rating">★★★★★</div>
-                    <p>"Great platform with excellent job opportunities. The dashboard makes tracking applications so much easier."</p>
-                    <div class="testimonial-author">
-                        <strong>Emily Rodriguez</strong>
-                        <span>UX Designer</span>
-                    </div>
-                </div>
-            </div>
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-bottom">
+            <p>&copy; 2025 JobPortal. All rights reserved.</p>
         </div>
-    </section>
+    </div>
+</footer>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>JobPortal</h3>
-                    <p>Your career journey starts here</p>
-                </div>
-                <div class="footer-section">
-                    <h4>For Candidates</h4>
-                    <ul>
-                        <li><a href="#">Browse Jobs</a></li>
-                        <li><a href="#">Career Advice</a></li>
-                        <li><a href="#">Resume Tips</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Contact</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="#">Help Center</a></li>
-                        <li><a href="#">FAQs</a></li>
-                        <li><a href="#">Terms of Service</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 JobPortal. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+<script src="scripts/main.js"></script>
 
-    <script src="scripts/main.js"></script>
-    <input type="file" id="resumeFileInput" accept=".pdf,.doc,.docx" style="display: none;">
+<!-- ✅ FILTER LOGIC -->
+<script>
+document.getElementById("searchBtn").addEventListener("click", function () {
+    const selectedType = document.getElementById("jobTypeFilter").value;
+    const jobs = document.querySelectorAll(".job-card");
+
+    jobs.forEach(job => {
+        const type = job.getAttribute("data-job-type");
+        job.style.display = (selectedType === "" || type === selectedType) ? "" : "none";
+    });
+});
+</script>
+
+<input type="file" id="resumeFileInput" accept=".pdf,.doc,.docx" style="display: none;">
 </body>
 </html>
