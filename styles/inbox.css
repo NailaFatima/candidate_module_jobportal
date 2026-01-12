@@ -1,16 +1,20 @@
 /* Inbox Section */
-.inbox-section {
+.inbox-section {  
   min-height: calc(100vh - 70px);
   background-color: var(--neutral-color);
+  display:flex;
 }
 
 .inbox-container {
   display: grid;
   grid-template-columns: 350px 1fr;
-  height: calc(100vh - 70px);
+  /* height: calc(100vh - 70px); */
+  width: 100%;
   max-width: 1400px;
   margin: 0 auto;
   background-color: var(--white);
+   height: calc(100vh - 70px);
+   /* overflow: hidden; */
 }
 
 /* Conversations Panel */
@@ -19,6 +23,7 @@
   display: flex;
   flex-direction: column;
   background-color: var(--white);
+  height: 100%;
 }
 
 .conversations-header {
@@ -52,10 +57,17 @@
   outline: none;
   border-color: var(--secondary-color);
 }
+.conversation-panelist{
+  top:0;
+  bottom:0;
+  overflow-y: scroll;
+}
 
 .conversations-list {
   flex: 1;
-  overflow-y: auto;
+  /*min-height: 0;*/
+
+
 }
 
 .conversation-item {
@@ -174,12 +186,18 @@
 }
 
 /* Messages Panel */
-.messages-panel {
+/* .messages-panel {
   display: flex;
   flex-direction: column;
   background-color: var(--white);
+} */
+.messages-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--white);
+  overflow-y: scroll;
 }
-
 .messages-header {
   padding: 1.5rem;
   border-bottom: 1px solid var(--light-gray);
@@ -210,11 +228,19 @@
   margin: 0;
 }
 
+/* .messages-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+  background-color: var(--neutral-color);
+} */
+ /* Scroll only messages, not header or input */
 .messages-container {
   flex: 1;
   overflow-y: auto;
   padding: 2rem;
   background-color: var(--neutral-color);
+  scroll-behavior: smooth;
 }
 
 .message-group {

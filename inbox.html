@@ -43,74 +43,75 @@
                 <div class="search-box-inbox">
                     <input type="text" placeholder="Search messages..." class="search-input-inbox">
                 </div>
-
-                <div class="conversations-list" id="conversationsList">
-                    <div class="conversation-item active" data-conversation="1">
-                        <div class="conversation-avatar">TC</div>
-                        <div class="conversation-content">
-                            <div class="conversation-header">
-                                <h4>TechCorp Inc.</h4>
-                                <span class="conversation-time">10:30 AM</span>
+                    <div class="conversation-panelist">
+                        <div class="conversations-list" id="conversationsList">
+                            <div class="conversation-item active" data-conversation="1">
+                                <div class="conversation-avatar">TC</div>
+                                <div class="conversation-content">
+                                    <div class="conversation-header">
+                                        <h4>TechCorp Inc.</h4>
+                                        <span class="conversation-time">10:30 AM</span>
+                                    </div>
+                                    <p class="conversation-preview">We'd like to schedule an interview...</p>
+                                    <span class="unread-badge">2</span>
+                                </div>
                             </div>
-                            <p class="conversation-preview">We'd like to schedule an interview...</p>
-                            <span class="unread-badge">2</span>
-                        </div>
-                    </div>
 
-                    <div class="conversation-item" data-conversation="2">
-                        <div class="conversation-avatar">DH</div>
-                        <div class="conversation-content">
-                            <div class="conversation-header">
-                                <h4>DesignHub</h4>
-                                <span class="conversation-time">Yesterday</span>
+                            <div class="conversation-item" data-conversation="2">
+                                <div class="conversation-avatar">DH</div>
+                                <div class="conversation-content">
+                                    <div class="conversation-header">
+                                        <h4>DesignHub</h4>
+                                        <span class="conversation-time">Yesterday</span>
+                                    </div>
+                                    <p class="conversation-preview">Thank you for your application. We...</p>
+                                </div>
                             </div>
-                            <p class="conversation-preview">Thank you for your application. We...</p>
-                        </div>
-                    </div>
 
-                    <div class="conversation-item" data-conversation="3">
-                        <div class="conversation-avatar">SL</div>
-                        <div class="conversation-content">
-                            <div class="conversation-header">
-                                <h4>StartupLabs</h4>
-                                <span class="conversation-time">2 days ago</span>
+                            <div class="conversation-item" data-conversation="3">
+                                <div class="conversation-avatar">SL</div>
+                                <div class="conversation-content">
+                                    <div class="conversation-header">
+                                        <h4>StartupLabs</h4>
+                                        <span class="conversation-time">2 days ago</span>
+                                    </div>
+                                    <p class="conversation-preview">Your profile looks impressive! Are you...</p>
+                                </div>
                             </div>
-                            <p class="conversation-preview">Your profile looks impressive! Are you...</p>
-                        </div>
-                    </div>
 
-                    <div class="conversation-item" data-conversation="4">
-                        <div class="conversation-avatar">CS</div>
-                        <div class="conversation-content">
-                            <div class="conversation-header">
-                                <h4>CloudSystems</h4>
-                                <span class="conversation-time">Dec 20</span>
+                            <div class="conversation-item" data-conversation="4">
+                                <div class="conversation-avatar">CS</div>
+                                <div class="conversation-content">
+                                    <div class="conversation-header">
+                                        <h4>CloudSystems</h4>
+                                        <span class="conversation-time">Dec 20</span>
+                                    </div>
+                                    <p class="conversation-preview">We have reviewed your resume and...</p>
+                                </div>
                             </div>
-                            <p class="conversation-preview">We have reviewed your resume and...</p>
-                        </div>
-                    </div>
 
-                    <div class="conversation-item" data-conversation="5">
-                        <div class="conversation-avatar">IL</div>
-                        <div class="conversation-content">
-                            <div class="conversation-header">
-                                <h4>InnovateLabs</h4>
-                                <span class="conversation-time">Dec 18</span>
+                            <div class="conversation-item" data-conversation="5">
+                                <div class="conversation-avatar">IL</div>
+                                <div class="conversation-content">
+                                    <div class="conversation-header">
+                                        <h4>InnovateLabs</h4>
+                                        <span class="conversation-time">Dec 18</span>
+                                    </div>
+                                    <p class="conversation-preview">Congratulations! We'd like to extend...</p>
+                                </div>
                             </div>
-                            <p class="conversation-preview">Congratulations! We'd like to extend...</p>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Messages Thread -->
-            <div class="messages-panel" id="messagesPanel">
-                <div class="messages-header">
-                    <button class="back-btn" id="backBtn">←</button>
-                    <div class="conversation-avatar">TC</div>
-                    <div class="thread-info">
-                        <h3>TechCorp Inc.</h3>
-                        <p class="thread-status">Online</p>
+                <!-- Messages Thread -->
+                <div class="messages-panel" id="messagesPanel">
+                    <div class="messages-header">
+                        <button class="back-btn" id="backBtn">←</button>
+                        <div class="conversation-avatar">TC</div>
+                        <div class="thread-info">
+                            <h3>TechCorp Inc.</h3>
+                            <p class="thread-status">Online</p>
                     </div>
                 </div>
 
@@ -189,11 +190,11 @@
             </div>
 
             <!-- Empty State (shown when no conversation selected on desktop) -->
-            <div class="empty-state" id="emptyState">
+            <!-- <div class="empty-state" id="emptyState">
                 <div class="empty-icon">💬</div>
                 <h3>Select a conversation</h3>
                 <p>Choose a message from the list to start chatting</p>
-            </div>
+            </div> -->
         </div>
     </section>
 
